@@ -1,1 +1,1 @@
-V3.5 — Poses animées, interactions et football. Déposer les six fichiers à la racine du dépôt existant. Exporter une sauvegarde avant mise à jour.
+V3.9 — Copie les six fichiers à la racine du même dépôt HTTPS. Sauvegarde avant la mise à jour. Jeu non officiel, usage familial ; les données personnelles sur un dépôt public sont accessibles publiquement.
