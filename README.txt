@@ -1,5 +1,7 @@
-ISAAC V5.8 — Version d'essai familiale (Isaac : version classique uniquement).
-Installation PWA : extraire les six fichiers, héberger dans un dossier HTTPS dédié à ce jeu, puis ouvrir index.html dans Safari (iPhone) ou Chrome (Android). Ajouter à l’écran d’accueil via le menu du navigateur.
-Avant mise à jour : exporter la sauvegarde via Options. Pour conserver la progression, garder la même adresse et le même navigateur ; sinon importer le fichier JSON. Ouvrir une première fois en ligne, fermer et rouvrir, puis tester le mode avion.
-V5.8 : annulation des gestes interrompus, restauration de l’option son, cache isolé par adresse, version affichée. Illustrations et icônes V5.7 conservées.
-Jeu familial non officiel. Ne pas publier les fichiers contenant des informations personnelles des enfants sur un site public. Aucun achat ni compte requis dans le jeu.
+ISAAC V6.5 — Édition de Noël familiale.
+
+Nouveau : parcours en sept écrans mis en valeur, lettre de Tata et récompense accessibles depuis l’accueil, édition locale du message dans Options, préparation de la surprise pour le prochain lancement. Miniatures, ressources, activités, règles et clés de sauvegarde conservées. Aucun achat ni publicité.
+
+Installation : extraire tous les fichiers ensemble dans le même dossier HTTPS privé que la V6.4. Avant de mettre à jour, exporter la sauvegarde dans Options. Garder la même adresse et le même navigateur pour conserver la progression ; sinon importer le JSON. Fermer puis rouvrir le jeu en ligne pour activer la nouvelle version. Vérifier ensuite en mode avion.
+Sur iPhone : si une ancienne icône reste affichée, exporter la sauvegarde avant de supprimer seulement le raccourci et de l’ajouter de nouveau dans Safari.
+Ne pas publier les fichiers personnalisés des enfants sur un site public. Aucun compte, publicité ou achat dans le jeu.
