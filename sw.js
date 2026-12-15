@@ -1,5 +1,5 @@
 const PREFIX='noel-isaac-'+encodeURIComponent(self.registration.scope)+'-';
-const CACHE=PREFIX+'v6-7-noel4';
+const CACHE=PREFIX+'v6-9-premium';
 const FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-v59-192.png','icon-v59-512.png'];
 const absolute=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);try{await c.addAll(FILES.map(f=>new Request(absolute(f),{cache:'reload'})));}catch(err){await caches.delete(CACHE);throw err;}await self.skipWaiting();})()));
