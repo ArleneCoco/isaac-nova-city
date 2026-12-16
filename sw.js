@@ -1,6 +1,6 @@
 const PREFIX='noel-isaac-'+encodeURIComponent(self.registration.scope)+'-';
-const CACHE=PREFIX+'v6-9-premium';
-const FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-v59-192.png','icon-v59-512.png'];
+const CACHE=PREFIX+'v7-0-elite';
+const FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-v59-192.png','icon-v59-512.png','isaac-images-1.js','isaac-images-2.js'];
 const absolute=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);try{await c.addAll(FILES.map(f=>new Request(absolute(f),{cache:'reload'})));}catch(err){await caches.delete(CACHE);throw err;}await self.skipWaiting();})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);await self.clients.claim();})()));
